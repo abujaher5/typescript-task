@@ -2,9 +2,9 @@
 
 - প্রথম পার্থক্য দেখা যায় declaration এ যেমন ইন্টারফেস
   কে interface এবং type alias কে type দ্বারা declaration করা হয় ।
-- বড় প্রজেক্টে Interface সাধারণত বেশি রিডেবল ও maintainable মনে করা হয়, আর Type দিয়ে বেশি flexibility পাওয়া যায় (যেমন union, conditional types), কিন্তু কিছু ক্ষেত্রে debugging একটু কঠিন হতে পারে।
-- Interface সহজে extends করে বাড়ানো যায়, কিন্তু Type-এ union অথবা intersection দিয়ে করা যায়
-  -Interface সাধারণত অবজেক্টের স্ট্রাকচার, ক্লাস কনট্রাক্ট এবং API shape নির্ধারণে বেশি উপযোগী। Type বেশি উপযুক্ত union, primitive alias, function type বা complex type তৈরির ক্ষেত্রে।
+- বড় প্রজেক্টে Interface সাধারণত বেশি রিডেবল ও maintainable মনে করা হয়, আর Type দিয়ে বেশি flexibility পাওয়া যায় (যেমন union, conditional types)।
+- Interface সহজে extends করে বাড়ানো যায়, কিন্তু Type-এ union অথবা intersection দিয়ে ব্যবহার করা হয় ।
+- Interface সাধারণত অবজেক্টের স্ট্রাকচার, ক্লাস কনট্রাক্ট এবং API shape নির্ধারণে বেশি উপযোগী। Type বেশি উপযুক্ত union, primitive alias, function type বা complex type তৈরির ক্ষেত্রে।
 
 ### উদাহরণ :
 
